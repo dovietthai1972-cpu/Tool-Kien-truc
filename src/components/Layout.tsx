@@ -19,7 +19,7 @@ export const Layout = ({ children, activeTab, onTabChange }: LayoutProps) => {
               <HardHat className="text-white w-6 h-6" />
             </div>
             <div className="hidden sm:flex flex-col">
-              <span className="font-extrabold text-2xl tracking-tight text-slate-900 leading-none">Tool hỗ trợ Kiến trúc</span>
+              <span className="font-extrabold text-2xl tracking-tight text-slate-900 leading-none">Tool Kiến trúc app</span>
               <span className="text-[10px] text-slate-400 font-medium mt-1">Website được thiết kế bởi Đỗ Việt Thắng - 0944.912.072</span>
             </div>
           </div>
