@@ -1,0 +1,8 @@
+{
+  "name": "Tool hỗ trợ Kiến trúc",
+  "description": "Nền tảng hiện đại, linh hoạt để quản lý dự án xây dựng, dự toán chi phí và theo dõi công trường.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

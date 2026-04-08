@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #0f172a; /* Sophisticated Slate 900 */
+  --color-brand-light: #334155;
+  --color-accent: #3b82f6; /* Modern Blue */
+  --color-surface: #f8fafc; /* Light Slate */
+}
+
+body {
+  background-color: var(--color-surface);
+  color: #0f172a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  @media (max-width: 768px) {
+    html, body, .hide-scrollbar {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+    html::-webkit-scrollbar, 
+    body::-webkit-scrollbar, 
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none !important;
+    }
+  }
+}
